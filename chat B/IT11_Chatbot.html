@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IT 11 · Timetable Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="IT11_Chatbot.css">
+</head>
+<body>
+<div class="orb orb-1"></div>
+<div class="orb orb-2"></div>
+<div class="orb orb-3"></div>
+<div class="toast" id="toast">📋 Timetable loaded!</div>
+
+<div class="app">
+  <div class="header">
+    <div class="avatar">
+      <img src="upsa.icon/OIP.webp" alt="UPSA Logo" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+    </div>
+    <div class="header-text">
+      <h1>IT 11 Assistant</h1>
+      <p>● Online · Timetable &amp; Support</p>
+    </div>
+    <div class="header-actions">
+      <button class="header-btn" title="Clear chat" onclick="clearChat()">🗑</button>
+      <button class="header-btn" title="Full schedule" onclick="sendQuick('Show full schedule')">📅</button>
+    </div>
+  </div>
+
+  <div class="quick-chips">
+    <span class="chip" onclick="sendQuick('Monday')">Mon</span>
+    <span class="chip" onclick="sendQuick('Tuesday')">Tue</span>
+    <span class="chip" onclick="sendQuick('Wednesday')">Wed</span>
+    <span class="chip" onclick="sendQuick('Friday')">Fri</span>
+    <span class="chip" onclick="sendQuick('Show full schedule')">Full Schedule</span>
+  </div>
+
+  <div class="chatbox" id="chatbox">
+    <div class="date-row">
+      <div class="date-badge" id="dateBadge">Today</div>
+    </div>
+
+    <div class="msg-row bot">
+      <div class="msg-icon">
+        <img src="upsa.icon/OIP.webp" alt="UPSA" style="width:24px;height:24px;object-fit:cover;border-radius:50%;">
+      </div>
+      <div class="bubble">
+        <div class="label">IT 11 Assistant</div>
+        Hey there! 👋 I'm your <strong>IT 11 Timetable Assistant</strong>.<br><br>
+        Ask me about your schedule, classes, or just say hi. What's your name?
+      </div>
+    </div>
+  </div>
+
+  <div class="input-area">
+    <div class="input-wrap">
+      <input id="userInput" placeholder="Ask about your schedule…" autocomplete="off">
+    </div>
+    <button class="send-btn" onclick="sendMessage()" id="sendBtn"><span class="send-arrow">➤</span></button>
+  </div>
+
+  <div class="footer">© 2026 IT 11 by Monarch. All rights reserved.</div>
+</div>
+
+<script src="IT11_Chatbot.js"></script>
+</body>
+</html>
